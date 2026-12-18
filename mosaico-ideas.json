@@ -1,0 +1,31 @@
+{
+  "schema": "mosaico-ideas/project-release/1",
+  "project": {
+    "title": "Mosaico 蓝牙提词翻页器",
+    "content_type": "software",
+    "category_id": 30,
+    "tags": ["蓝牙", "BLE HID", "提词器", "翻页器", "ESP-Mosaico", "效率工具"]
+  },
+  "firmware": "build/ble_clicker-system-update.irisfw",
+  "website": {
+    "readme": "website/readme.md",
+    "covers": ["website/cover.png", "website/screen.png"]
+  },
+  "device": {
+    "default_locale": "zh-CN",
+    "presentations": {
+      "zh-CN": {
+        "name": "Mosaico 蓝牙提词翻页器",
+        "description": "把 ESP-Mosaico 变成蓝牙鼠标，为手机提词 App 提供实体翻页。轻触上下大按键切换上一句/下一句，按住「连滚」连续下翻，带振动反馈和状态屏。适合雷鸟 iO 等 AI 眼镜提词。",
+        "font": "components/app_clicker/ui/fonts/NotoSansSC-Regular.ttf",
+        "icon": "website/icon.png"
+      },
+      "en": {
+        "name": "Mosaico BLE Teleprompter Clicker",
+        "description": "ESP-Mosaico as a BLE HID mouse for phone teleprompter apps. Tap the big Up/Down buttons for previous/next line, or hold the small Scroll button for continuous scrolling. Haptic feedback and status screen included.",
+        "font": "components/app_clicker/ui/fonts/NotoSansSC-Regular.ttf",
+        "icon": "website/icon.png"
+      }
+    }
+  }
+}
